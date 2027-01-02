@@ -260,7 +260,7 @@ export default function Dashboard() {
   ];
 
   return (
-    <div className="sg-page min-h-screen flex flex-col overflow-x-hidden">
+    <div className="sg-page min-h-screen flex flex-col overflow-x-clip">
       <AppNavbar />
 
       <main className="flex-1 max-w-6xl w-full mx-auto px-3.5 sm:px-6 py-6 sm:py-8 space-y-5 sm:space-y-6">
