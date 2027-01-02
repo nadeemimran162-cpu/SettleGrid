@@ -1,5 +1,8 @@
 /* AppNavbar */
 .sg-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
   background-color: var(--sg-forest-dark);
   border-bottom: 1px solid #1c5242;
 }
@@ -422,6 +425,9 @@
 
 /* AppShell */
 .sg-shell-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
   background-color: rgb(247 245 239 / 0.95);
   border-color: var(--sg-border);
 }
@@ -439,6 +445,9 @@
 }
 
 .sg-layout-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
   background-color: #ffffff;
   border-color: rgb(226 232 240 / 0.9);
 }
@@ -602,10 +611,6 @@
 }
 
 /* Safe mobile guardrails (non-destructive) */
-.sg-page {
-  overflow-x: clip;
-}
-
 .sg-card {
   max-width: 100%;
   min-width: 0;
